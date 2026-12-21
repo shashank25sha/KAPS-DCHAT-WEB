@@ -10,7 +10,9 @@ KAPS DCHAT WEB is a browser-based decentralized messaging project associated wit
 
 **Winner — Web3 Track, Hack-A-Sol 3.0 | IIIT Naya Raipur**
 
-<img src="assets/hackathon-winner.webp" alt="Run(g)ta team winning the Web3 track at Hack-A-Sol 3.0" width="600">
+<p align="left">
+  <img src="hackathon-winner.webp" width="350" alt="Team Run(g)ta winning Web3 Track at Hack-A-Sol 3.0">
+</p>
 
 The Run(g)ta team earned Web3 track winner recognition at Hack-A-Sol 3.0. This repository preserves the project concept, technical notes, team information, and achievement for portfolio and learning purposes.
 
